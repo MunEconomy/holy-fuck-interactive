@@ -1,0 +1,1 @@
+import{c as s,j as e,O as a,M as i}from"./OpeningFilm-DjPLDhkG.js";/* empty css                           *//* empty css                 */const t=document.getElementById("site-navigation"),n=t?.dataset.page;if(t&&n==="artwork"){const o=document.getElementById("site-content")??void 0;s.createRoot(t).render(e.jsx(a,{inertTarget:o,children:e.jsx(i,{page:n})}))}
